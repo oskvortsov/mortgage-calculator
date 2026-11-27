@@ -26,3 +26,4 @@ npm test
 Если уже установлен Google Chrome, можно запустить `PLAYWRIGHT_CHROME_CHANNEL=chrome npm test`.
 Тесты используют контрольные значения и сверяют подсказки графиков с карточками и таблицами.
 # mortgage-calculator
+# mortgage-calculator
