@@ -1,0 +1,31 @@
+{
+  "name": "mortgage-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:unit": "node --test tests/unit/*.test.mjs"
+  },
+  "dependencies": {
+    "@mantine/core": "^8",
+    "@mantine/hooks": "^8",
+    "lucide-react": "^0.577",
+    "papaparse": "^5",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "^3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/papaparse": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}
